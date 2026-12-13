@@ -57,3 +57,7 @@ Cette commande conserve le volume contenant le modèle téléchargé.
 ## Contexte
 
 Projet réalisé dans le cadre d'un travail pratique sur Docker et Docker Compose.
+
+## Rapport du TP
+
+[Consulter le rapport du TP (PDF)](docs/Rapport_TP_Docker_Assistant_IA.pdf)
